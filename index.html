@@ -44,6 +44,7 @@
 { "@type": "EducationalOrganization", "name": "42 Madrid" }
 ],
 "hasOccupation": { "@type": "Occupation", "name": "Store Manager / Department Manager", "occupationLocation": { "@type": "City", "name": "Madrid" } },
+"hasCredential": [{"@type": "EducationalOccupationalCredential", "name": "Claude 101", "url": "https://academy.claude.com/verify/104578615f6915f3f9e6d9b0f8230a50", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}}, {"@type": "EducationalOccupationalCredential", "name": "Claude Code 101", "url": "https://academy.claude.com/verify/be5acd51bda6fe11fd29fae113a03f4c", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}}, {"@type": "EducationalOccupationalCredential", "name": "Claude Platform 101", "url": "https://academy.claude.com/verify/88addeb5b193472c35dda3dfc9ceb8b4", "recognizedBy": {"@type": "Organization", "name": "Anthropic"}}, {"@type": "EducationalOccupationalCredential", "name": "Project Management Foundations, Initiation, and Planning", "url": "https://coursera.org/verify/UYHCFFBC2S7Z"}, {"@type": "EducationalOccupationalCredential", "name": "Project Management Essentials", "url": "https://www.credly.com/badges/c4d87935-0a4c-4e9b-b46e-3b922bec553b/linked_in_profile"}],
 "sameAs": ["https://www.linkedin.com/in/diazrandy/", "https://github.com/diazrandy"]
 }
 </script>
@@ -132,6 +133,18 @@ section>h2,.two h2{font-size:30px;letter-spacing:-.025em;margin:0 0 24px}
 .wl li span.m{color:var(--ink-soft);font-size:15.5px}
 .wl p{margin:0;color:var(--ink-soft)}
 @media (prefers-reduced-motion:reduce){.mk .ring{animation:none;opacity:0}}
+.certs{display:grid;gap:16px;margin:0 0 28px}
+.certs.three{grid-template-columns:repeat(3,1fr)}
+.certs.two{grid-template-columns:repeat(2,1fr)}
+a.card.cert{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+.cert .seal{width:44px;height:44px;color:var(--accent);margin-bottom:8px;transition:transform .35s}
+.cert:hover .seal{transform:rotate(-10deg) scale(1.1)}
+a.card.cert .tag{margin:0}
+a.card.cert h3{margin:0;font-size:20px;letter-spacing:-.01em}
+a.card.cert p.v{margin:auto 0 0;padding-top:12px;color:var(--accent);font-weight:600;font-size:15px}
+.certnote{color:var(--ink-soft);margin:-8px 0 22px}
+@media (max-width:860px){.certs.three,.certs.two{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cert .seal{transition:none}}
 .about .cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
 .about .q{font-size:clamp(24px,2.8vw,32px);margin:24px 0 0}
 .q{margin:26px 0;padding:0;font-size:clamp(24px,3.6vw,34px);line-height:1.15;letter-spacing:-.02em;font-weight:800;max-width:none}
@@ -234,7 +247,7 @@ footer{padding:64px 0 48px}
 <div>
 <p class="es">Hoy estudio programación en 42 Madrid. Mi objetivo es aplicar automatización y análisis de datos a stock, ventas y turnos, sumando tecnología a lo que mejor sé hacer: dirigir tiendas y desarrollar equipos.</p>
 <p class="en">Today I study programming and data analysis at 42 Madrid. My goal is to apply automation and data to stock, sales and shift planning, so I can run stores and develop teams with better information.</p>
-<p class="highlight"><span class="es">Abierto a nuevas oportunidades en retail operations en Madrid: dirección de tienda y de sección, planificación comercial omnicanal y análisis de datos.</span><span class="en">Open to new opportunities in retail operations in Madrid: store and department management, commercial and stock planning, omnichannel and data analysis.</p>
+<p class="highlight"><span class="es">Abierto a nuevas oportunidades en retail operations en Madrid: dirección de tienda y de sección, planificación comercial omnicanal y análisis de datos.</span><span class="en">Open to new opportunities in retail operations in Madrid: store and department management, commercial and stock planning, omnichannel and data analysis.</span></p>
 </div>
 </div>
 </section>
@@ -283,7 +296,7 @@ footer{padding:64px 0 48px}
 <div class="edu"><h3>42 Madrid · Fundación Telefónica</h3><p><span class="es">Common Core, Programación · desde sept. 2026 (Piscina: jul. 2026). Programa basado en proyectos: C, Python, algoritmos, gestión de memoria, Shell, Git y Linux. Sin horario fijo, compatible con jornada completa.</span><span class="en">Common Core, Programming · since Sept. 2026 (Piscina: Jul. 2026). Project-based programme: C, Python, algorithms, memory management, Shell, Git and Linux. No fixed schedule, compatible with a full-time job.</span></p></div>
 <div class="edu"><h3>ISIE, Madrid</h3><p><span class="es">Curso Universitario en Dirección Comercial y Marketing · dic. 2024 – dic. 2025. Ventas y negociación, marketing digital, omnicanalidad y comercio electrónico.</span><span class="en">University Course in Commercial Management and Marketing · Dec. 2024 – Dec. 2025. Sales and negotiation, digital marketing, omnichannel and e-commerce.</span></p></div>
 <div class="edu"><h3>Universidad de Oriente, Venezuela</h3><p><span class="es">Ingeniero Geólogo · 2010 · título homologado en España (2025)</span><span class="en">Geological Engineer · 2010 · degree officially recognised in Spain (2025)</span></p></div>
-<div class="edu"><h3><span class="es">Certificaciones</span><span class="en">Certifications</span></h3><p>Project Management Foundations, Initiation, and Planning · Project Management Essentials</p></div>
+
 </div>
 <div>
 <h2 data-n="06"><span class="es">Aptitudes</span><span class="en">Skills</span></h2>
@@ -295,6 +308,14 @@ footer{padding:64px 0 48px}
 </div>
 </section>
 
+<section class="rv" id="certificaciones" aria-labelledby="cert-h">
+<h2 id="cert-h"><span class="es">Insignias y certificaciones</span><span class="en">Badges and certifications</span></h2>
+<p class="certnote"><span class="es">Formación en inteligencia artificial y en gestión de proyectos. Cada insignia enlaza con su verificación oficial.</span><span class="en">Training in artificial intelligence and project management. Each badge links to its official verification.</span></p>
+<h3 class="small"><span class="es">Inteligencia artificial</span><span class="en">Artificial intelligence</span></h3>
+<div class="certs three"><a class="card cert" href="https://academy.claude.com/verify/104578615f6915f3f9e6d9b0f8230a50" target="_blank" rel="noopener" aria-label="Claude 101, Anthropic Academy: verificar credencial / verify credential"><svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5.2 3.6 6.3-.4 2.2 5.9 5.4 3.4-1.7 6.1 1.7 6.1-5.4 3.4-2.2 5.9-6.3-.4L24 44l-5.2-3.6-6.3.4-2.2-5.9-5.4-3.4 1.7-6.1-1.7-6.1 5.4-3.4 2.2-5.9 6.3.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16.5 24.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="tag">Anthropic Academy</p><h3>Claude 101</h3><p class="v"><span class="es">Verificar credencial ↗</span><span class="en">Verify credential ↗</span></p></a><a class="card cert" href="https://academy.claude.com/verify/be5acd51bda6fe11fd29fae113a03f4c" target="_blank" rel="noopener" aria-label="Claude Code 101, Anthropic Academy: verificar credencial / verify credential"><svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5.2 3.6 6.3-.4 2.2 5.9 5.4 3.4-1.7 6.1 1.7 6.1-5.4 3.4-2.2 5.9-6.3-.4L24 44l-5.2-3.6-6.3.4-2.2-5.9-5.4-3.4 1.7-6.1-1.7-6.1 5.4-3.4 2.2-5.9 6.3.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16.5 24.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="tag">Anthropic Academy</p><h3>Claude Code 101</h3><p class="v"><span class="es">Verificar credencial ↗</span><span class="en">Verify credential ↗</span></p></a><a class="card cert" href="https://academy.claude.com/verify/88addeb5b193472c35dda3dfc9ceb8b4" target="_blank" rel="noopener" aria-label="Claude Platform 101, Anthropic Academy: verificar credencial / verify credential"><svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5.2 3.6 6.3-.4 2.2 5.9 5.4 3.4-1.7 6.1 1.7 6.1-5.4 3.4-2.2 5.9-6.3-.4L24 44l-5.2-3.6-6.3.4-2.2-5.9-5.4-3.4 1.7-6.1-1.7-6.1 5.4-3.4 2.2-5.9 6.3.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16.5 24.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="tag">Anthropic Academy</p><h3>Claude Platform 101</h3><p class="v"><span class="es">Verificar credencial ↗</span><span class="en">Verify credential ↗</span></p></a></div>
+<h3 class="small"><span class="es">Gestión de proyectos</span><span class="en">Project management</span></h3>
+<div class="certs two"><a class="card cert" href="https://coursera.org/verify/UYHCFFBC2S7Z" target="_blank" rel="noopener" aria-label="Project Management Foundations, Initiation, and Planning: verificar en Coursera / verify on Coursera"><svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5.2 3.6 6.3-.4 2.2 5.9 5.4 3.4-1.7 6.1 1.7 6.1-5.4 3.4-2.2 5.9-6.3-.4L24 44l-5.2-3.6-6.3.4-2.2-5.9-5.4-3.4 1.7-6.1-1.7-6.1 5.4-3.4 2.2-5.9 6.3.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16.5 24.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="tag">Coursera</p><h3>Project Management Foundations, Initiation, and Planning</h3><p class="v"><span class="es">Verificar credencial ↗</span><span class="en">Verify credential ↗</span></p></a><a class="card cert" href="https://www.credly.com/badges/c4d87935-0a4c-4e9b-b46e-3b922bec553b/linked_in_profile" target="_blank" rel="noopener" aria-label="Project Management Essentials: verificar en Credly / verify on Credly"><svg class="seal" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l5.2 3.6 6.3-.4 2.2 5.9 5.4 3.4-1.7 6.1 1.7 6.1-5.4 3.4-2.2 5.9-6.3-.4L24 44l-5.2-3.6-6.3.4-2.2-5.9-5.4-3.4 1.7-6.1-1.7-6.1 5.4-3.4 2.2-5.9 6.3.4z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M16.5 24.5l5 5 10-11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><p class="tag">Credly</p><h3>Project Management Essentials</h3><p class="v"><span class="es">Verificar credencial ↗</span><span class="en">Verify credential ↗</span></p></a></div>
+</section>
 </main>
 <footer id="contact">
 <div class="contact">
