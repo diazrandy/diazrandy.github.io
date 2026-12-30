@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Tienda e Internet, Juntos">
+<rect width="800" height="450" fill="#f8fafc"/>
+<rect x="24" y="24" width="752" height="402" rx="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="24" y="24" width="752" height="86" rx="24" fill="#0f172a"/>
+<rect x="24" y="86" width="752" height="24" fill="#0f172a"/>
+<circle cx="64" cy="67" r="10" fill="#14b8a6"/><circle cx="92" cy="67" r="10" fill="#334155"/><circle cx="120" cy="67" r="10" fill="#334155"/>
+<text x="152" y="62" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Tienda e Internet, Juntos</text>
+<text x="152" y="90" font-family="Inter,Arial,sans-serif" font-size="17" fill="#cbd5e1">Un cliente, un stock, una decisión</text>
+<rect x="56" y="140" width="300" height="92" rx="16" fill="#f0fdfa" stroke="#99f6e4"/>
+<text x="80" y="172" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#0f766e">TIENDA</text>
+<text x="80" y="206" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">Ventas · servicio</text>
+<rect x="444" y="140" width="300" height="92" rx="16" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="468" y="172" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1" fill="#64748b">INTERNET</text>
+<text x="468" y="206" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="800" fill="#0f172a">Pedidos · entrega</text>
+<path d="M206 232 L376 286 M594 232 L424 286" stroke="#14b8a6" stroke-width="4" stroke-linecap="round" fill="none"/>
+<circle cx="400" cy="292" r="26" fill="#0f766e"/>
+<text x="400" y="301" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#ffffff">+</text>
+<rect x="56" y="322" width="176" height="34" rx="17" fill="#ccfbf1"/><text x="144" y="344" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#0f766e">Recogida en tienda</text>
+<rect x="248" y="322" width="150" height="34" rx="17" fill="#f1f5f9"/><text x="323" y="344" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#334155">Stock compartido</text>
+<rect x="414" y="322" width="176" height="34" rx="17" fill="#fef3c7"/><text x="502" y="344" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="700" fill="#92400e">Devolución en tienda</text>
+<rect x="560" y="378" width="184" height="34" rx="17" fill="#0f766e"/>
+<text x="652" y="400" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Demo en vivo &#8599;</text>
+<text x="56" y="400" font-family="Inter,Arial,sans-serif" font-size="13" fill="#64748b">Randy Díaz · Retail Ops</text>
+</svg>

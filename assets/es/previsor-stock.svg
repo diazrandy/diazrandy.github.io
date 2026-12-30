@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" role="img" aria-label="Previsor de Stock">
+<rect width="800" height="450" fill="#f8fafc"/>
+<rect x="24" y="24" width="752" height="402" rx="24" fill="#ffffff" stroke="#e2e8f0" stroke-width="2"/>
+<rect x="24" y="24" width="752" height="86" rx="24" fill="#0f172a"/>
+<rect x="24" y="86" width="752" height="24" fill="#0f172a"/>
+<circle cx="64" cy="67" r="10" fill="#14b8a6"/><circle cx="92" cy="67" r="10" fill="#334155"/><circle cx="120" cy="67" r="10" fill="#334155"/>
+<text x="152" y="62" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Previsor de Stock</text>
+<text x="152" y="90" font-family="Inter,Arial,sans-serif" font-size="17" fill="#cbd5e1">Qué reponer hoy para no perder ventas</text>
+<text x="56" y="168" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#0f172a">Ingresos en riesgo</text><rect x="300" y="150" width="360" height="22" rx="11" fill="#e2e8f0"/><rect x="300" y="150" width="310" height="22" rx="11" fill="#dc2626"/><text x="676" y="168" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#dc2626">86%</text><text x="56" y="220" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#0f172a">Reponer ahora</text><rect x="300" y="202" width="360" height="22" rx="11" fill="#e2e8f0"/><rect x="300" y="202" width="266" height="22" rx="11" fill="#d97706"/><text x="676" y="220" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#d97706">74%</text><text x="56" y="272" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#0f172a">Traspaso 48h</text><rect x="300" y="254" width="360" height="22" rx="11" fill="#e2e8f0"/><rect x="300" y="254" width="187" height="22" rx="11" fill="#0f766e"/><text x="676" y="272" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#0f766e">52%</text><text x="56" y="324" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="600" fill="#0f172a">Pedido central</text><rect x="300" y="306" width="360" height="22" rx="11" fill="#e2e8f0"/><rect x="300" y="306" width="137" height="22" rx="11" fill="#14b8a6"/><text x="676" y="324" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#14b8a6">38%</text>
+<rect x="560" y="378" width="184" height="34" rx="17" fill="#0f766e"/>
+<text x="652" y="400" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="15" font-weight="700" fill="#ffffff">Demo en vivo &#8599;</text>
+<text x="56" y="400" font-family="Inter,Arial,sans-serif" font-size="13" fill="#64748b">Randy Díaz · Retail Ops</text>
+</svg>
